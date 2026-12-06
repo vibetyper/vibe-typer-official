@@ -23,9 +23,9 @@
 
 <p align="center">
   <a href="https://vibetyper.com/downloads"><img alt="Linux, Windows, macOS, iOS and Android" src="https://img.shields.io/badge/platforms-Linux%20%7C%20Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20Android-4c1?style=flat-square"></a>
-  <a href="https://vibetyper.com/pricing"><img alt="Free plan" src="https://img.shields.io/badge/free%20plan-2%2C000%20words%20a%20month-blue?style=flat-square"></a>
+  <a href="https://vibetyper.com/pricing"><img alt="Free plan" src="https://img.shields.io/badge/free%20plan-1%2C000%20words%20a%20month-blue?style=flat-square"></a>
   <a href="https://apps.apple.com/app/vibe-typer/id6787101284"><img alt="App Store" src="https://img.shields.io/badge/App%20Store-iPhone-black?style=flat-square&logo=apple"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.vibetyper.android"><img alt="Google Play" src="https://img.shields.io/badge/Google%20Play-Android%20beta-black?style=flat-square&logo=googleplay"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.vibetyper.android"><img alt="Google Play" src="https://img.shields.io/badge/Google%20Play-Android-black?style=flat-square&logo=googleplay"></a>
   <a href="https://discord.com/invite/s43JqaGxsZ"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
   <a href="https://x.com/vibetyper"><img alt="X" src="https://img.shields.io/badge/X-%40vibetyper-000?style=flat-square&logo=x"></a>
 </p>
@@ -36,12 +36,12 @@
     <th>Dark</th>
   </tr>
   <tr>
-    <td><img src="https://vibetyper.com/images/app/activity-pro-light-1120.webp?v=b9ec3301" alt="Vibe Typer activity dashboard in light mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
-    <td><img src="https://vibetyper.com/images/app/activity-pro-dark-1120.webp?v=b9ec3301" alt="Vibe Typer activity dashboard in dark mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/activity-pro-light-1120.webp?v=2b955420" alt="Vibe Typer activity dashboard in light mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/activity-pro-dark-1120.webp?v=2b955420" alt="Vibe Typer activity dashboard in dark mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
   </tr>
   <tr>
-    <td><img src="https://vibetyper.com/images/app/history-diff-light-1120.webp?v=b9ec3301" alt="Vibe Typer history in light mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
-    <td><img src="https://vibetyper.com/images/app/history-diff-dark-1120.webp?v=b9ec3301" alt="Vibe Typer history in dark mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/history-diff-light-1120.webp?v=2b955420" alt="Vibe Typer history in light mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/history-diff-dark-1120.webp?v=2b955420" alt="Vibe Typer history in dark mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
   </tr>
 </table>
 
@@ -70,7 +70,7 @@ It runs natively on Linux (Wayland and X11), Windows and macOS, and as a dictati
 | Windows | Windows 10 or later, 64-bit | [vibe-typer-Setup.exe](https://cdn.vibetyper.com/releases/windows/vibe-typer-Setup.exe) |
 | macOS | macOS 12 Monterey or later, Apple Silicon | [VibeTyper-arm64.dmg](https://cdn.vibetyper.com/releases/mac/VibeTyper-arm64.dmg) |
 | iPhone | iOS 17 or later | [App Store](https://apps.apple.com/app/vibe-typer/id6787101284) |
-| Android | Android 9 or later, open beta | [Google Play](https://play.google.com/store/apps/details?id=com.vibetyper.android) |
+| Android | Android 9 or later | [Google Play](https://play.google.com/store/apps/details?id=com.vibetyper.android) |
 
 ### Linux
 
@@ -92,7 +92,7 @@ Install from the App Store, enable the "Vibe Typer Dictation" keyboard in iOS Se
 
 ### Android
 
-Install the open beta from [Google Play](https://play.google.com/store/apps/details?id=com.vibetyper.android), turn on the Vibe Typer keyboard, and switch to it in any app. Sign in with the same account and your language, tone and dictionary carry over.
+Install it from [Google Play](https://play.google.com/store/apps/details?id=com.vibetyper.android), turn on the Vibe Typer keyboard, and switch to it in any app. Sign in with the same account and your language, tone and dictionary carry over.
 
 ## Linux voice typing on Wayland and X11
 
@@ -162,7 +162,7 @@ Full policy: [vibetyper.com/privacy](https://vibetyper.com/privacy). Detail: [lo
 
 | | Free | Pro |
 |---|---|---|
-| Transcribed words | 2,000 a month | Unlimited |
+| Transcribed words | 1,000 a month | Unlimited |
 | AI operations (Rewrite and Reply) | 20 a month | Unlimited |
 | Magic Formatter, dictionary, every platform | Included | Included |
 | Price | $0, no card | $8 a month billed annually, or $10 month to month |
