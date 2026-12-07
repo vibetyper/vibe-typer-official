@@ -36,12 +36,12 @@
     <th>Dark</th>
   </tr>
   <tr>
-    <td><img src="https://vibetyper.com/images/app/activity-pro-light-1120.webp?v=2b955420" alt="Vibe Typer activity dashboard in light mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
-    <td><img src="https://vibetyper.com/images/app/activity-pro-dark-1120.webp?v=2b955420" alt="Vibe Typer activity dashboard in dark mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/activity-pro-light-1120.webp?v=d9bb7a27" alt="Vibe Typer activity dashboard in light mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/activity-pro-dark-1120.webp?v=d9bb7a27" alt="Vibe Typer activity dashboard in dark mode: words dictated, speaking pace, time saved and a streak calendar" width="420"></td>
   </tr>
   <tr>
-    <td><img src="https://vibetyper.com/images/app/history-diff-light-1120.webp?v=2b955420" alt="Vibe Typer history in light mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
-    <td><img src="https://vibetyper.com/images/app/history-diff-dark-1120.webp?v=2b955420" alt="Vibe Typer history in dark mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/history-diff-light-1120.webp?v=d9bb7a27" alt="Vibe Typer history in light mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
+    <td><img src="https://vibetyper.com/images/app/history-diff-dark-1120.webp?v=d9bb7a27" alt="Vibe Typer history in dark mode showing the Magic Formatter diff between what was said and what was typed" width="420"></td>
   </tr>
 </table>
 
