@@ -115,7 +115,7 @@ Every feature is available on the free plan. Pro removes the monthly caps.
 
 **Dictation**
 
-- Hold to talk or press to toggle, up to 5 minutes a take. Esc cancels, F8 re-pastes the last take.
+- Hold to talk or press to toggle. Only talking counts toward a take's 5 minutes, so you can stop and think, and a take can run 15 minutes. Esc cancels, F8 re-pastes the last take.
 - Works in any app, including full-screen apps, terminals and code editors. Automatic mode picks the right paste method per app (Ctrl + Shift + V in Linux terminals, for example) and you can override it per app.
 - 99 languages. Tell it up to five you speak and it detects between them, or have it follow your keyboard layout.
 - Pause sensitivity so it waits while you think, mutes other apps while you record, and a microphone switcher in the tray.
