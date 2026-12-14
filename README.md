@@ -59,7 +59,7 @@ It runs natively on Linux (Wayland and X11), Windows and macOS, and as a dictati
 - **Fast on any machine.** Transcription runs on our servers, on large speech models and inference hardware built for speed, not on your CPU. Press the hotkey again and the text lands before your hand is back on the keyboard, on a five-year-old laptop as much as on a workstation. The models that transcribe best are the ones consumer hardware runs slowest, which is why local tools make you choose between accuracy and waiting.
 - **Text you can send without editing.** Magic Formatter, our own model built just for cleaning up dictation, drops fillers, false starts and self-corrections and sets punctuation, capitals, paragraphs and lists, without adding a word or rewording what you said, then shows you a word-level diff of what it changed.
 - **Configurable where it matters.** A dictionary with Smart, Whole word and Exact phrase matching that offers to learn from your corrections. Per-app paste rules. A second hotkey, mouse-button bindings, and hooks that run shell commands when recording starts and stops.
-- **Linux is a first-class citizen.** One AppImage for Ubuntu, Fedora, Debian, Arch and Mint. Native text insertion on both Wayland and X11, no xdotool, no ydotool. Wispr Flow has no official Linux app, and Superwhisper's Linux preview needs Wayland with Hyprland, KDE Plasma or GNOME.
+- **Linux is a first-class citizen.** One AppImage for Ubuntu, Fedora, Debian, Arch and Mint. Native text insertion on both Wayland and X11, no xdotool, no ydotool. Vibe Typer has run on Linux since July 2025. Superwhisper's Linux preview needs Wayland with Hyprland, KDE Plasma or GNOME.
 - **No recordings kept.** Audio is processed in memory on our servers and discarded. No recordings, no transcripts, no training on your voice. History stays on your device.
 
 ## Install
@@ -107,7 +107,7 @@ The full walkthrough, desktop by desktop: [voice typing on Wayland](https://vibe
 
 ## Wispr Flow on Linux
 
-Wispr Flow has no official Linux app. Its pricing page, checked 17 November 2026, lists Mac, Windows, iOS and Android. Vibe Typer runs natively on Linux, on Wayland and X11, and the same account works on Mac, Windows, iPhone and Android. Guide: [Wispr Flow on Linux](https://vibetyper.com/blog/wisprflow-alternative-linux-guide)
+Wispr Flow has had an official Linux app since December 2026: an AppImage for x86_64 PCs. Vibe Typer has run natively on Linux since July 2025 and runs on Wayland and X11. Magic Formatter cleanup is built in, and the same account works on Mac, Windows, iPhone and Android. Guide: [Wispr Flow on Linux](https://vibetyper.com/blog/wisprflow-alternative-linux-guide)
 
 ## Features
 
@@ -171,11 +171,11 @@ Business seats with central billing are available for teams. Details at [vibetyp
 
 ## Compared with Wispr Flow and Superwhisper
 
-Checked 17 November 2026 against each vendor's site.
+Checked 17 November 2026 against each vendor's site, and Wispr Flow's Linux row on 14 December 2026.
 
 | | Vibe Typer | Wispr Flow | Superwhisper |
 |---|---|---|---|
-| Linux | Yes, Wayland and X11 | No official app | Preview, Wayland only (Hyprland, KDE Plasma or GNOME) |
+| Linux | Yes, since July 2025, and on Wayland since November 2025 | Yes, an AppImage, since December 2026 | Preview, Wayland only (Hyprland, KDE Plasma or GNOME) |
 | Windows | Yes | Yes | Yes |
 | macOS | Yes | Yes | Yes |
 | iPhone | Yes | Yes | Yes |
