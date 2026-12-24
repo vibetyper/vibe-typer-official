@@ -41,7 +41,7 @@ Press your hotkey in any app, say what you mean, and press it again. Vibe Typer 
 
 - **Quick to start.** Install it, pick a hotkey and talk. No models to download and nothing to set up per app.
 - **Fast on any machine.** Transcription runs on large speech models on our servers, so a five-year-old laptop gets its text as fast as a workstation.
-- **Text you can send as it is.** Magic Formatter, our own cleanup model, tidies what you said without adding words or rewording you, and shows you every change it made.
+- **Text you can send as it is.** Magic Formatter, our own cleanup model, tidies what you said without adding words, and shows you every change it made.
 - **Made for Linux too.** One AppImage for Ubuntu, Fedora, Debian, Arch and Mint that types natively on Wayland and X11. On Linux since July 2025.
 - **Private by design.** Audio is processed in memory and dropped. No recordings or transcripts are kept, and nothing trains on your voice.
 
