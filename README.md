@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://vibetyper.com/downloads"><img alt="Mac, Windows, Linux, iPhone and Android" src="https://img.shields.io/badge/platforms-Mac%20%7C%20Windows%20%7C%20Linux%20%7C%20iPhone%20%7C%20Android-4c1?style=flat-square"></a>
-  <a href="https://vibetyper.com/pricing"><img alt="Free plan" src="https://img.shields.io/badge/free%20plan-1%2C000%20words%20a%20month-blue?style=flat-square"></a>
+  <a href="https://vibetyper.com/pricing"><img alt="Free plan" src="https://img.shields.io/badge/free%20plan-2%2C000%20words%20a%20month-blue?style=flat-square"></a>
   <a href="https://discord.com/invite/s43JqaGxsZ"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
 </p>
 
@@ -85,8 +85,10 @@ Audio is held in memory only while it's transcribed, then dropped. Your text com
 
 ## Pricing
 
-- **Free:** 1,000 words and 20 AI commands a month, every feature, no card.
+- **Free:** 2,000 words and 20 AI commands a month, every feature, no card.
 - **Pro:** unlimited, $8 a month billed annually or $10 month to month.
+
+When you use up your free words, you can try Pro free for 7 days. You need a card to start. Cancel before the trial ends and you won't be charged. Otherwise your Pro plan starts. It's one trial per person, for people who haven't had Pro before.
 
 Team seats with one bill are at [vibetyper.com/pricing](https://vibetyper.com/pricing).
 
